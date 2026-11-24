@@ -1,0 +1,14 @@
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Thunder Hole', '/english/usa/caves/ThunderHole.html', 'ThunderHole', 'NorthAmerica', 'usa', 'United States of America', 'caves', 'me', 44.3205941, -68.1885381);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Saint Mary Eleoussa', '/english/gr/subterranea/Psarades.html', 'Psarades', 'Europe', 'gr', 'Greece', 'subterranea', 'WesternMacedonia', 40.8087209, 20.9981902);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Agios Arsenios', '/english/gr/subterranea/AgiosArsenios.html', 'AgiosArsenios', 'Europe', 'gr', 'Greece', 'subterranea', 'Epirus', 39.301042, 20.497160);
+UPDATE `sights`
+SET `Latitude`='44.3404365',
+    `Longitude`='-68.1766035'
+WHERE `filename` = '/english/usa/caves/Anemone.html';
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Abyss of Styx', '/english/gr/caves/Styx.html', 'Styx', 'Europe', 'gr', 'Greece', 'caves', 'Epirus', 39.296194, 20.515020);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Acheron Springs', '/english/gr/springs/Acheron.html', 'Acheron', 'Europe', 'gr', 'Greece', 'springs', 'Epirus', 39.3285008, 20.6231672);
