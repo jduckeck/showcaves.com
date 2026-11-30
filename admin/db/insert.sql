@@ -12,3 +12,9 @@ INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, cou
 VALUES ('yes', 'Abyss of Styx', '/english/gr/caves/Styx.html', 'Styx', 'Europe', 'gr', 'Greece', 'caves', 'Epirus', 39.296194, 20.515020);
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Acheron Springs', '/english/gr/springs/Acheron.html', 'Acheron', 'Europe', 'gr', 'Greece', 'springs', 'Epirus', 39.3285008, 20.6231672);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Äsbech Gorge', '/english/lu/gorges/Aesbech.html', 'Aesbech', 'Europe', 'lu', 'Luxembourg', 'gorges', 'Grevenmacher', 49.817853, 6.375726);
+UPDATE `sights`
+SET `Latitude`='49.8158506',
+    `Longitude`='6.3588032'
+WHERE `filename` = '/english/lu/subterranea/Breechkaul.html';
