@@ -282,6 +282,8 @@ Redirect 301 /english/de/gorges/Wolfsschlucht.html /english/de/gorges/Wolfsschlu
 Redirect 301 /english/it/caves/Dragone.html /errors/Deleted.html
 Redirect 301 /english/other/caves/Skull.html /english/car/caves/Skull.html
 Redirect 301 /german/explain/Mines/Opal.html /german/explain/Resources/Opal.html
+Redirect 301 /english/lu/subterranea/Hohllay.html /english/lu/subterranea/Breechkaul.html
+Redirect 301 /english/lu/caves/Piteschkummer.html /english/lu/subterranea/Breechkaul.html
 
 
 #Redirect 301 /english/other/subterranea/VanisKvabebi.html /english/ge/subterranea/VanisKvabebi.html
