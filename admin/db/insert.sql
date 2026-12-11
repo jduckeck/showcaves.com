@@ -1,4 +1,8 @@
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Tunnel de lave 2007', '/english/fr/caves/2007Flow.html', '2007Flow', 'Europe', 'fr', 'France', 'caves', 'Reunion', -21.2879379, 55.7962397);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Yeşildirek Mağarası', '/english/tr/caves/Yesildirek.html', 'Yesildirek', 'Europe', 'tr', 'Turkey', 'caves', 'CentralAnatolia', 36.720512, 32.611538);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Thunder Hole', '/english/usa/caves/ThunderHole.html', 'ThunderHole', 'NorthAmerica', 'usa', 'United States of America', 'caves', 'me', 44.3205941, -68.1885381);
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Saint Mary Eleoussa', '/english/gr/subterranea/Psarades.html', 'Psarades', 'Europe', 'gr', 'Greece', 'subterranea', 'WesternMacedonia', 40.8087209, 20.9981902);
