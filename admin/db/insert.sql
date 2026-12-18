@@ -1,6 +1,10 @@
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Kulusuk Ice Cave', '/english/dk/caves/Kulusuk.html', 'Kulusuk', 'Europe', 'dk', 'Denmark', 'caves', 'Greenland', 65.5745158, -37.1857440);
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Odense Bunkermuseum', '/english/dk/subterranea/Odense.html', 'Odense', 'Europe', 'dk', 'Denmark', 'subterranea', 'Syddanmark', 55.385350, 10.407454);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Tirpitz Bunker', '/english/dk/subterranea/Tirpitz.html', 'Tirpitz', 'Europe', 'dk', 'Denmark', 'subterranea', 'Syddanmark', 55.550393, 8.172205);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Tunnel de lave 2007', '/english/fr/caves/2007Flow.html', '2007Flow', 'Europe', 'fr', 'France', 'caves', 'Reunion', -21.2879379, 55.7962397);
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Yeşildirek Mağarası', '/english/tr/caves/Yesildirek.html', 'Yesildirek', 'Europe', 'tr', 'Turkey', 'caves', 'CentralAnatolia', 36.720512, 32.611538);
