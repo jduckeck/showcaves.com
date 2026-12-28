@@ -88,3 +88,5 @@ UPDATE `sights`
 SET `Latitude`='19.7423440',
     `Longitude`='-70.4194793'
 WHERE `filename` = '/english/do/showcaves/Cabarete.html';
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Rathskeller Cafe', '/english/usa/subterranea/RathskellerCafeMN.html', 'RathskellerCafeMN', 'NorthAmerica', 'usa', 'United States of America', 'subterranea', 'mn', 44.9553183, -93.1020929);
