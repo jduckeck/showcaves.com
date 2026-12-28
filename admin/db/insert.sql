@@ -91,4 +91,6 @@ WHERE `filename` = '/english/do/showcaves/Cabarete.html';
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
 VALUES ('yes', 'Rathskeller Cafe', '/english/usa/subterranea/RathskellerCafeMN.html', 'RathskellerCafeMN', 'NorthAmerica', 'usa', 'United States of America', 'subterranea', 'mn', 44.9553183, -93.1020929);
 INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
-VALUES ('yes', 'Rathskeller', '/english/usa/subterranea/RathskellerTX.html', 'RathskellerTX', 'NorthAmerica', 'usa', 'United States of America', 'subterranea', 'mi', 30.272958, -98.868818);
+VALUES ('yes', 'Rathskeller', '/english/usa/subterranea/RathskellerTX.html', 'RathskellerTX', 'NorthAmerica', 'usa', 'United States of America', 'subterranea', 'tx', 30.272958, -98.868818);
+INSERT INTO sights (visible, name, filename, sortby, continent, countrycode, country, category, region, Latitude, Longitude)
+VALUES ('yes', 'Rathskeller', '/english/usa/subterranea/RathskellerMN.html', 'RathskellerMN', 'NorthAmerica', 'usa', 'United States of America', 'subterranea', 'mn', 46.7884758, -92.0953754);
