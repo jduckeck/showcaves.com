@@ -80,3 +80,11 @@ UPDATE `sights`
 SET `Latitude`='49.7288723',
     `Longitude`='11.0761434'
 WHERE `filename` = '/english/de/subterranea/ForchheimerKeller.html';
+UPDATE `sights`
+SET `Latitude`='18.4532259',
+    `Longitude`='-69.9334194'
+WHERE `filename` = '/english/do/subterranea/ElMeson.html';
+UPDATE `sights`
+SET `Latitude`='19.7423440',
+    `Longitude`='-70.4194793'
+WHERE `filename` = '/english/do/showcaves/Cabarete.html';
