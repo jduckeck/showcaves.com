@@ -138,6 +138,8 @@ Redirect 301 /english/kr/showcaves/Gossidong.html /english/kr/showcaves/Gossi.ht
 Redirect 301 /english/my/caves/Simon.html /english/my/caves/Lagang.html
 Redirect 301 /english/no/region/AustAgder.html /english/no/region/Agder.html
 Redirect 301 /english/no/region/VestAgder.html /english/no/region/Agder.html
+Redirect 301 /english/no/region/Hordaland.html /english/no/region/Vestland.html
+Redirect 301 /english/no/region/SognOgFjordane.html /english/no/region/Vestland.html
 Redirect 301 /english/np/showcaves/Suddah.html /english/np/showcaves/Siddah.html
 Redirect 301 /english/other/caves/AlfredoJahn.html /english/ve/caves/AlfredoJahn.html
 Redirect 301 /english/other/caves/AliBarbour.html /english/ke/caves/AliBarbour.html
@@ -284,6 +286,9 @@ Redirect 301 /english/other/caves/Skull.html /english/car/caves/Skull.html
 Redirect 301 /german/explain/Mines/Opal.html /german/explain/Resources/Opal.html
 Redirect 301 /english/lu/subterranea/Hohllay.html /english/lu/subterranea/Breechkaul.html
 Redirect 301 /english/lu/caves/Piteschkummer.html /english/lu/subterranea/Breechkaul.html
+Redirect 301 /english/vn/region/BacKan.html /english/vn/region/ThaiNguyen.html
+Redirect 301 /english/vn/region/BaRiaVungTau.html /english/vn/region/HoChiMinhCity.html
+Redirect 301 /english/vn/region/QuangBinh.html /english/vn/region/QuangTri.html
 
 
 #Redirect 301 /english/other/subterranea/VanisKvabebi.html /english/ge/subterranea/VanisKvabebi.html
